@@ -1,0 +1,29 @@
+modules:
+  jira:issuePanel:
+    - key: tambora-test-cases-panel
+      resource: main
+      resolver:
+        function: resolver
+      title: Tambora Test Cases
+      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+
+  function:
+    - key: resolver
+      handler: resolvers/index.handler
+
+resources:
+  - key: main
+    path: static/tambora-panel/build
+
+app:
+  id: ari:cloud:ecosystem::app/d6e6d26f-331c-48b9-b1c7-5fa0336535af
+  runtime:
+    name: nodejs22.x
+
+permissions:
+  external:
+    fetch:
+      backend:
+        - address: api.tambora.io
+        - address: "*.tambora.io"
+  scopes: []

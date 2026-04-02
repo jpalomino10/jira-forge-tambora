@@ -1,0 +1,7 @@
+node_modules/
+static/tambora-panel/node_modules/
+static/tambora-panel/build/
+.env
+.env.local
+*.log
+.DS_Store

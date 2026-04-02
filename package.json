@@ -1,0 +1,14 @@
+{
+  "name": "tambora-test-cases",
+  "version": "1.0.0",
+  "description": "Jira issue panel that displays Tambora test cases linked to a ticket",
+  "main": "src/index.js",
+  "license": "MIT",
+  "dependencies": {
+    "@forge/api": "^7.1.2",
+    "@forge/resolver": "^1.7.1"
+  },
+  "devDependencies": {
+    "@forge/cli": "^12.0.0"
+  }
+}
